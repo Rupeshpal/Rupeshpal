@@ -28,12 +28,16 @@ I aim to contribute to innovative, high-impact projects in a growth-driven envir
 - PHP
 - JavaScript
 - C++
+- python
+- Django
 
 ### ⚙️ Frameworks & Libraries
 - Laravel
 - CodeIgniter 3
 - Bootstrap
 - Tailwind CSS
+- next js
+- React js
 
 ### 🌐 Frontend
 - HTML5, CSS3
@@ -127,8 +131,8 @@ Tribhuvan University, Kathmandu
 Nepalaya College  
 
 🎓 **Diploma in Computer Engineering**  
-Haryana State Board of Technical Education, India  
-(2019 – 2022)  
+Haryana State Board of Technical Education, India
+(2020 – 2023)  
 
 ---
 
