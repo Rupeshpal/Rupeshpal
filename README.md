@@ -136,18 +136,6 @@ Haryana State Board of Technical Education, India
 
 ---
 
-## 👤 Personal Details
-
-- **Full Name:** Rupesh Prasad Pal  
-- **Nationality:** Nepali  
-- **Languages:** English, Nepali, Hindi, Bhojpuri  
-
-📍 Permanent Address: Bisrampur-5, Bara, Nepal  
-📍 Temporary Address: Kathmandu  
-
-📞 Emergency Contact: +779-9701179370  
-
----
 
 ## 📊 GitHub Stats (Optional)
 
