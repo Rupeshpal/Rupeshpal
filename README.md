@@ -8,7 +8,7 @@
 
 ## 🚀 About Me
 
-Detail-oriented and results-driven **Software Developer** with 1+ year of experience in building, optimizing, and deploying scalable web applications.
+Detail-oriented and results-driven **Software Developer** with 2+ year of experience in building, optimizing, and deploying scalable web applications.
 
 I specialize in **PHP (Laravel, CodeIgniter)** and modern frontend technologies like **React.js**, with hands-on experience in integrating RESTful APIs for seamless data flow. I enjoy building clean, efficient, and user-friendly systems.
 
