@@ -1,144 +1,88 @@
-# 👋 Hi, I'm Rupesh Pal
 
-📧 palrupesh292@gmail.com  
-📞 +977-9821190260  
-🔗 [LinkedIn](https://www.linkedin.com/in/rupesh-pal-839b09261/) <!-- Add your LinkedIn URL here -->
+# Hi, I'm Rupesh Pal 👋
 
----
+### Mid-Level Laravel Backend Developer | PHP | API Engineering
+
+I am a Backend Developer focused on building scalable,
+secure, and maintainable web applications using Laravel.
+
+I enjoy designing RESTful APIs, database architectures,
+authentication systems, and production-ready backend services.
+
+📍 Kathmandu, Nepal
 
 ## 🚀 About Me
 
-Detail-oriented and results-driven **Software Developer** with 2+ year of experience in building, optimizing, and deploying scalable web applications.
+- 💻 3+ years of software development experience
+- ⚙️ Specialized in Laravel and PHP backend development
+- 🔐 Experienced in API authentication and authorization
+- 🗄️ Working with MySQL, Redis, and database optimization
+- 🏗️ Interested in scalable SaaS architecture and system design
+- 🌱 Currently learning advanced backend architecture
 
-I specialize in **PHP (Laravel, CodeIgniter)** and modern frontend technologies like **React.js**, with hands-on experience in integrating RESTful APIs for seamless data flow. I enjoy building clean, efficient, and user-friendly systems.
+## 🛠️ Technical Skills
 
-Currently expanding my expertise in:
-- 🐳 Docker & Containerization  
-- ☸️ Kubernetes (K8s)  
-- 🔗 Webhooks & Event-driven systems  
-- 🧩 Microservices Architecture  
-
-I aim to contribute to innovative, high-impact projects in a growth-driven environment.
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Programming Languages
+**Backend**
 - PHP
-- JavaScript
-- C++
-- python
-- Django
-
-### ⚙️ Frameworks & Libraries
 - Laravel
-- CodeIgniter 3
-- Bootstrap
-- Tailwind CSS
-- next js
-- React js
+- RESTful API
+- Laravel Sanctum
+- Filament
 
-### 🌐 Frontend
-- HTML5, CSS3
-- AJAX, jQuery
-- React.js
-
-### 🧩 CMS
-- WordPress
-- Custom Plugin Development
-
-### 🔄 DevOps & Tools
-- Git & GitHub
-- CI/CD Pipelines
-- GitHub Actions
-- Docker (Learning & Applying)
-- Kubernetes (Basic Understanding)
-
-### 🗄️ Database
+**Database & Caching**
 - MySQL
+- Redis
+- Database Indexing
+- Query Optimization
 
-### 🧰 Tools
-- VS Code
-- Chrome DevTools
-- ATOM
+**DevOps & Tools**
+- Docker
+- Git
+- GitHub
+- Postman
+- Linux
 
----
+## 🔥 Featured Projects
 
-## 💼 Experience
+### 1. School Management System API
+- Laravel REST API
+- Role-based access control
+- Student and teacher management
+- Attendance and fee management
+- CSV/XLSX student imports
 
-### 🧑‍💻 Web Developer — Shreeja Digital Agency  
-📅 June 2025 – Present  
-- Developing scalable web applications using PHP & Laravel  
-- Designing and integrating RESTful APIs with modern frontend frameworks  
-- Working on performance optimization and system scalability  
-- Exploring Docker-based deployments and microservices architecture  
-- Collaborating with cross-functional teams for project delivery  
+### 2. E-Election SaaS
+- Multi-tenant architecture
+- Secure voting workflows
+- Election lifecycle management
+- Ballot integrity and verification
+- Laravel and Filament
 
----
+### 3. Snooker House POS
+- Table and cash management
+- Player credit management
+- Transaction tracking
+- Daily reports
 
-### 🧑‍💻 Web Developer — Danson Solutions  
-📅 Nov 2024 – May 2025  
-- Developed dynamic web applications using PHP & Laravel  
-- Built and integrated RESTful APIs with React.js frontend  
-- Developed custom WordPress plugins  
-- Implemented responsive UI with Bootstrap & Tailwind  
-- Collaborated with teams for efficient project delivery  
+## 📚 Currently Learning
 
----
+- System Design
+- Redis and Caching Strategies
+- Queue and Background Jobs
+- Database Optimization
+- Distributed Systems
 
-### 🧑‍💻 Web Developer — Tezash Tech  
-📅 Jan 2024 – Nov 2024  
-- Developed applications using PHP & CodeIgniter 3  
-- Built REST APIs and integrated with React.js  
-- Improved performance by 30% through optimization  
-- Enhanced UX using AJAX & jQuery  
-- Managed WordPress sites and custom solutions  
+## 📊 GitHub Statistics
 
----
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rupeshpal68&show_icons=true&theme=tokyonight)
 
-### 👨‍💻 Web Developer Intern — Tezash Tech  
-📅 Oct 2023 – Dec 2023  
-- Assisted in full-stack development  
-- Worked with CodeIgniter & AJAX features  
-- Supported React integration testing  
-- Contributed to responsive UI design  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rupeshpal68&layout=compact&theme=tokyonight)
 
----
+## 🤝 Connect With Me
 
-## 📌 Projects
-
-### 🏥 Hospital Management System
-- Built using **Laravel (API)** + **React.js (Frontend)**
-- Features:
-  - Patient Registration (OPD, IPD, EMR)
-  - Billing & Reports
-  - Performance analytics
+- GitHub: https://github.com/Rupeshpal
+- LinkedIn: https://www.linkedin.com/in/rupesh-pal-839b09261/
+- Email: palrupesh292@gmail.com
 
 ---
-
-### 🔐 WordPress Custom Plugin (JWT Auth)
-- Integrated React app with WordPress using JWT Authentication  
-- Enabled secure access to AI tools  
-- Built REST API-based authentication system  
-
----
-
-## 🎓 Education
-
-🎓 **BSc. CSIT (Running)**  
-Tribhuvan University, Kathmandu  
-Nepalaya College  
-
-🎓 **Diploma in Computer Engineering**  
-Haryana State Board of Technical Education, India
-(2020 – 2023)  
-
----
-
-
-## 📊 GitHub Stats (Optional)
-
-```md
-<!-- Replace YOUR_USERNAME -->
-![Rupesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rupeshpal&show_icons=true)
+*Building better software, one commit at a time.*
