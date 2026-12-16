@@ -1,12 +1,10 @@
 # 👋 Hi, I'm Rupesh Pal
 
-### Mid-Level Laravel Backend Developer | PHP Engineer | WordPress Developer | REST API Specialist
+### Mid-Level Laravel Backend Developer | PHP Engineer | WordPress Developer
 
-I am a Backend Developer with **3+ years of software development experience**, specializing in building scalable, secure, and maintainable web applications using Laravel, PHP, and WordPress.
+I am a Backend Developer with **3+ years of software development experience**, specializing in building scalable, secure, and maintainable web applications using **Laravel, PHP, and WordPress**.
 
-My primary focus is designing robust RESTful APIs, developing business-driven applications, optimizing database performance, implementing secure authentication systems, developing custom WordPress solutions, and building production-ready backend architectures.
-
-I enjoy solving complex backend challenges and transforming business requirements into reliable software solutions.
+My primary focus is backend architecture, RESTful API development, database optimization, authentication systems, SaaS applications, and custom WordPress solutions.
 
 📍 Kathmandu, Nepal
 
@@ -16,19 +14,17 @@ I enjoy solving complex backend challenges and transforming business requirement
 
 - 💻 3+ years of software development experience.
 - ⚙️ Specialized in Laravel, PHP, and backend engineering.
-- 🌐 Experienced in WordPress development and website customization.
-- 🔌 Experienced in designing and developing RESTful APIs.
-- 🔐 Implementing authentication, authorization, and role-based access control.
-- 🗄️ Working with MySQL, Redis, database indexing, and query optimization.
-- 📖 API documentation using Swagger / OpenAPI, Scribe, and Scalar.
-- 🧩 Interested in custom WordPress themes, plugins, and WooCommerce solutions.
-- 🏗️ Building SaaS platforms, CMS solutions, and business management systems.
-- ⚡ Interested in application performance, scalability, and system design.
-- 🌱 Continuously learning advanced backend architecture and distributed systems.
+- 🌐 WordPress website development and customization.
+- 🔌 RESTful API development and integration.
+- 🔐 Authentication, authorization, and role-based access control.
+- 🗄️ MySQL, Redis, database indexing, and query optimization.
+- 📖 API documentation using OpenAPI, Swagger, Scalar, and Scribe.
+- 🏗️ SaaS platforms and business management systems.
+- ⚡ Interested in scalable architecture and system design.
 
 ---
 
-## 🛠️ Technical Skills & Technologies
+## 🛠️ Technical Skills
 
 ### Backend Development
 
@@ -37,10 +33,9 @@ I enjoy solving complex backend challenges and transforming business requirement
 \
 
 
-- PHP & Object-Oriented Programming
-- Laravel Framework
-- RESTful API Development
+- Object-Oriented Programming (OOP)
 - Laravel Sanctum
+- RESTful API Development
 - Service Layer & Repository Pattern
 - Middleware, Events, Listeners & Jobs
 - Filament Admin Panel Development
@@ -51,8 +46,7 @@ I enjoy solving complex backend challenges and transforming business requirement
 \
 
 
-- Custom WordPress Theme Development
-- Custom Plugin Development
+- WordPress Website Development & Customization
 - WordPress Hooks, Actions & Filters
 - Custom Post Types & Taxonomies
 - WordPress REST API Integration
@@ -61,12 +55,9 @@ I enjoy solving complex backend challenges and transforming business requirement
 - GeoDirectory Customization
 - WPCode & Custom PHP Snippets
 - WordPress Database Management
-- Website Performance & Security Optimization
-- WordPress Deployment & Maintenance
+- Website Performance & Security
 
 ### API Development & Documentation
-
-
 
 \
 
@@ -81,7 +72,7 @@ I enjoy solving complex backend challenges and transforming business requirement
 - Pagination, Filtering & Sorting
 - API Security & Rate Limiting
 
-### Frontend & UI Technologies
+### Frontend Development
 
 
 
@@ -89,30 +80,22 @@ I enjoy solving complex backend challenges and transforming business requirement
 \
 
 
-- HTML5 & CSS3
-- JavaScript
-- Tailwind CSS
-- Bootstrap
 - Blade Templates
 - Alpine.js
 - Responsive Web Design
+- JavaScript & AJAX
 
 ### Database & Caching
 
-\
-
-
-- Database Design & Normalization
 - MySQL & Eloquent ORM
+- Database Design & Normalization
 - Database Indexing & Query Optimization
 - Database Transactions
 - Concurrency Control & Row-Level Locking
 - Redis Caching Strategies
 - Cache Invalidation
-- Database Performance Optimization
 
 ### DevOps & Development Tools
-
 
 
 
@@ -121,7 +104,7 @@ I enjoy solving complex backend challenges and transforming business requirement
 
 - Docker & Containerization
 - Linux Server Management
-- Nginx & Web Server Configuration
+- Nginx Configuration
 - Git & GitHub Workflows
 - API Testing & Debugging
 - Cloudflare R2 / S3 Storage
@@ -148,7 +131,7 @@ A comprehensive school management backend designed to digitize academic and admi
 
 **Technology Stack**
 
-`Laravel 12` `PHP 8.3` `MySQL` `Sanctum` `Redis` `Cloudflare R2` `Resend` `Docker`
+`Laravel 12` `PHP 8.3` `MySQL` `Sanctum` `Cloudflare R2` `Resend` `Docker`
 
 **API Documentation & Testing**
 
@@ -174,7 +157,7 @@ A multi-tenant election management platform designed for educational institution
 
 **Technology Stack**
 
-`Laravel` `PHP 8.3` `Filament 3` `Livewire 3` `MySQL` `Redis` `Tailwind CSS 4` `Cloudflare R2` `Docker`
+`Laravel` `PHP` `Filament 3` `Livewire 3` `MySQL` `Redis` `Tailwind CSS 4` `Cloudflare R2` `Docker`
 
 **Testing & Development Tools**
 
@@ -184,7 +167,7 @@ A multi-tenant election management platform designed for educational institution
 
 ### 3. 🍽️ Restaurant Management & POS System
 
-A business management and point-of-sale solution for managing restaurant operations, orders, billing, and daily sales.
+A restaurant management and point-of-sale solution for handling orders, billing, inventory, and daily operations.
 
 **Key Features**
 
@@ -201,7 +184,7 @@ A business management and point-of-sale solution for managing restaurant operati
 
 **Technology Stack**
 
-`Laravel` `PHP` `Filament` `Livewire` `MySQL` `Redis` `Alpine.js` `Tailwind CSS` `DomPDF`
+`Laravel` `PHP` `Filament` `Livewire` `MySQL` `Alpine.js` `Tailwind CSS` `DomPDF`
 
 ---
 
@@ -227,7 +210,7 @@ A financial management platform designed for educational institutions to automat
 
 **Technology Stack**
 
-`Laravel` `PHP` `Filament` `Livewire` `MySQL` `Redis` `Laravel Queues` `Laravel Notifications` `DomPDF` `Laravel Excel`
+`Laravel` `PHP` `Filament` `Livewire` `MySQL` `Laravel Queues` `Laravel Notifications` `DomPDF` `Laravel Excel`
 
 ---
 
@@ -254,9 +237,9 @@ A point-of-sale and club management solution designed to streamline snooker tabl
 
 ### 6. 🤖 AI-Powered Employee Attendance Management System
 
-An intelligent HRMS concept designed to automate workforce attendance tracking, employee management, and attendance analytics.
+An AI-powered HRMS project concept focused on automating workforce attendance tracking and employee management.
 
-**Key Features**
+**Planned Features**
 
 - Employee & Department Management
 - GPS-Based Attendance Tracking
@@ -267,19 +250,19 @@ An intelligent HRMS concept designed to automate workforce attendance tracking, 
 - Attendance Analytics
 - AI-Based Attendance Anomaly Detection
 
-**Technology Stack**
+**Proposed Technology Stack**
 
-`Laravel` `PHP` `Filament` `MySQL` `Redis` `Python` `FastAPI` `Docker`
+`Laravel` `PHP` `Filament` `MySQL` `Python` `FastAPI` `Docker`
 
 ---
 
 ### 7. 🌐 WordPress Business Directory & Website Development
 
-Custom WordPress development focused on building business directory platforms, dynamic websites, and location-based business discovery solutions.
+WordPress development focused on business directory platforms, website customization, and location-based business discovery.
 
 **Key Features**
 
-- Custom WordPress Website Development
+- WordPress Website Development
 - GeoDirectory Business Listing Management
 - Location-Based Business Discovery
 - Country & City-Based Business Filtering
@@ -293,7 +276,7 @@ Custom WordPress development focused on building business directory platforms, d
 
 **Technology Stack**
 
-`WordPress` `PHP` `MySQL` `WooCommerce` `GeoDirectory` `Elementor` `JavaScript` `AJAX` `HTML5` `CSS3` `WPCode` `Cloudflare`
+`WordPress` `PHP` `MySQL` `GeoDirectory` `Elementor` `JavaScript` `AJAX` `HTML5` `CSS3` `WPCode` `Cloudflare`
 
 ---
 
@@ -352,27 +335,25 @@ I focus on building well-structured, maintainable, and developer-friendly APIs.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Rupeshpal&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Rupeshpal\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170" alt="Rupesh's GitHub statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Rupeshpal&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Rupeshpal\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" alt="Most used programming languages"/> \</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Rupeshpal&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Rupeshpal\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Rupeshpal&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Rupeshpal\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" alt="Most Used Languages" /> \</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Rupeshpal&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Rupeshpal\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/> \</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Rupeshpal&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Rupeshpal\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-\<p align="left">
+\<p align="center">
 &#x20; \<a href="[https://github.com/Rupeshpal](https://github.com/Rupeshpal)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
 &#x20; \</a>
 &#x20; \<a href="[https://www.linkedin.com/in/rupesh-pal-839b09261/](https://www.linkedin.com/in/rupesh-pal-839b09261/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
 &#x20; \</a>
 &#x20; \<a href="mailto\:palrupesh292\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
 &#x20; \</a>
 \</p>
-
----
 
 \<p align="center">
 &#x20; \<i>"Building scalable systems, developing powerful web solutions, and solving real-world problems through technology."\</i>
