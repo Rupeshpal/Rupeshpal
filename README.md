@@ -28,12 +28,11 @@ My primary focus is backend architecture, RESTful API development, database opti
 
 ### Backend Development
 
-
-
-\
-
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
 - Object-Oriented Programming (OOP)
+- Laravel Framework
 - Laravel Sanctum
 - RESTful API Development
 - Service Layer & Repository Pattern
@@ -42,9 +41,9 @@ My primary focus is backend architecture, RESTful API development, database opti
 
 ### WordPress Development
 
-
-\
-
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
 
 - WordPress Website Development & Customization
 - WordPress Hooks, Actions & Filters
@@ -59,8 +58,8 @@ My primary focus is backend architecture, RESTful API development, database opti
 
 ### API Development & Documentation
 
-\
-
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 - RESTful API Architecture
 - API Versioning & Authentication
@@ -74,11 +73,11 @@ My primary focus is backend architecture, RESTful API development, database opti
 
 ### Frontend Development
 
-
-
-
-\
-
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 - Blade Templates
 - Alpine.js
@@ -86,6 +85,9 @@ My primary focus is backend architecture, RESTful API development, database opti
 - JavaScript & AJAX
 
 ### Database & Caching
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 - MySQL & Eloquent ORM
 - Database Design & Normalization
@@ -97,10 +99,10 @@ My primary focus is backend architecture, RESTful API development, database opti
 
 ### DevOps & Development Tools
 
-
-
-\
-
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
 - Docker & Containerization
 - Linux Server Management
@@ -119,7 +121,6 @@ My primary focus is backend architecture, RESTful API development, database opti
 A comprehensive school management backend designed to digitize academic and administrative operations.
 
 **Key Features**
-
 - Student, Teacher, Parent & Admin Management
 - Role-Based Access Control (RBAC)
 - Attendance & Examination Management
@@ -144,7 +145,6 @@ A comprehensive school management backend designed to digitize academic and admi
 A multi-tenant election management platform designed for educational institutions to conduct secure and transparent digital elections.
 
 **Key Features**
-
 - Multi-Tenant Architecture
 - College & Student Management
 - Secure Voter Authentication
@@ -170,7 +170,6 @@ A multi-tenant election management platform designed for educational institution
 A restaurant management and point-of-sale solution for handling orders, billing, inventory, and daily operations.
 
 **Key Features**
-
 - Restaurant Table & Floor Management
 - Menu & Food Category Management
 - Dine-In, Takeaway & Delivery Orders
@@ -193,7 +192,6 @@ A restaurant management and point-of-sale solution for handling orders, billing,
 A financial management platform designed for educational institutions to automate student billing, fee collection, and financial reporting.
 
 **Key Features**
-
 - Student Admission & Enrollment
 - Course, Batch & Semester Management
 - Flexible Fee Structure Configuration
@@ -219,7 +217,6 @@ A financial management platform designed for educational institutions to automat
 A point-of-sale and club management solution designed to streamline snooker table operations, player billing, cash management, and tournaments.
 
 **Key Features**
-
 - Snooker Table & Session Management
 - Hourly Rate Calculation
 - Player Credit & Balance Management
@@ -240,7 +237,6 @@ A point-of-sale and club management solution designed to streamline snooker tabl
 An AI-powered HRMS project concept focused on automating workforce attendance tracking and employee management.
 
 **Planned Features**
-
 - Employee & Department Management
 - GPS-Based Attendance Tracking
 - Geofencing Validation
@@ -261,7 +257,6 @@ An AI-powered HRMS project concept focused on automating workforce attendance tr
 WordPress development focused on business directory platforms, website customization, and location-based business discovery.
 
 **Key Features**
-
 - WordPress Website Development
 - GeoDirectory Business Listing Management
 - Location-Based Business Discovery
@@ -285,7 +280,6 @@ WordPress development focused on business directory platforms, website customiza
 I focus on building well-structured, maintainable, and developer-friendly APIs.
 
 **API Development**
-
 - RESTful API Architecture
 - API Versioning
 - Authentication & Authorization
@@ -295,7 +289,6 @@ I focus on building well-structured, maintainable, and developer-friendly APIs.
 - Rate Limiting & API Security
 
 **API Documentation Tools**
-
 - Swagger / OpenAPI Specification
 - Scalar Interactive API Reference
 - Laravel Scribe
@@ -335,26 +328,36 @@ I focus on building well-structured, maintainable, and developer-friendly APIs.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Rupeshpal&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Rupeshpal\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Rupeshpal&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Rupeshpal\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" alt="Most Used Languages" /> \</p>
+<div align="center">
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Rupeshpal&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Rupeshpal\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rupeshpal&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rupeshpal&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+
+  <br/><br/>
+
+  <img src="https://streak-stats.demolab.com?user=Rupeshpal&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Rupeshpal](https://github.com/Rupeshpal)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/rupesh-pal-839b09261/](https://www.linkedin.com/in/rupesh-pal-839b09261/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:palrupesh292\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<i>"Building scalable systems, developing powerful web solutions, and solving real-world problems through technology."\</i>
-\</p>
+  <a href="https://github.com/Rupeshpal">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/rupesh-pal-839b09261/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:palrupesh292@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+  <br/><br/>
+
+  <i>Building scalable systems, developing powerful web solutions, and solving real-world problems through technology.</i>
+
+</div>
